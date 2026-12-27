@@ -8,8 +8,8 @@ import { Component, OnInit } from '@angular/core';
 export class SidebarComponent implements OnInit {
   isActive = false;
   showMenu = '';
-  lastUpdate = new Date('06/09/2026 10:14 AM');
-  lastUpdateTooltip = 'Add Policiew menu item below Android';
+  lastUpdate = new Date('12/27/2026 09:42 PM');
+  lastUpdateTooltip = 'Updated CV., Add Policiew menu item below Android/iOS';
 
   ngOnInit() {
     this.lastUpdateTooltip = this.lastUpdateTooltip + '';
